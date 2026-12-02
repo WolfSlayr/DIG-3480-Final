@@ -1,2 +1,5 @@
 # DIG-3480-Final
-Credit
+Coding Credit:
+Zeyad - 
+Layne - 
+Connor - 
